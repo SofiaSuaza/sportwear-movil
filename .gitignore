@@ -1,0 +1,17 @@
+﻿# FLUTTER
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/.packages
+frontend/pubspec.lock
+
+# NODE.JS
+backend/node_modules/
+backend/.env
+backend/dist/
+backend/*.log
+
+# GENERAL
+.DS_Store
+Thumbs.db
